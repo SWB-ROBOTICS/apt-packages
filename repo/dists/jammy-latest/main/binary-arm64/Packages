@@ -32,19 +32,19 @@ Description: A package for interfacing with JBD (Jiangsu BaoDun) battery managem
  This package provides a C++ library for communicating with JBD batteries over serial communication, allowing reading of battery parameters such as voltage, current, temperature, and cell voltages.
 
 Package: ros-humble-swb-bldc-wheel
-Version: 1.0.1-0jammy+main15
+Version: 1.0.1-0jammy+main16
 Architecture: arm64
 Maintainer: "Seung Seok Oh" <oxcarxierra@gmail.com>
-Installed-Size: 2660
+Installed-Size: 2663
 Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), liblgpio1 (>= 0.1.6.1), libpython3.10 (>= 3.10.0), libstdc++6 (>= 11), ros-humble-fastcdr, nlohmann-json3-dev, ros-humble-controller-manager, ros-humble-diff-drive-controller, ros-humble-geometry-msgs, ros-humble-hardware-interface, ros-humble-joint-state-broadcaster, ros-humble-nav-msgs, ros-humble-pluginlib, ros-humble-rclcpp, ros-humble-rclcpp-lifecycle, ros-humble-robot-state-publisher, ros-humble-rosidl-default-generators, ros-humble-rosidl-default-runtime, ros-humble-sensor-msgs, ros-humble-std-msgs, ros-humble-std-srvs, ros-humble-swb-serial (>= 1.2.2), ros-humble-tf2, ros-humble-tf2-geometry-msgs, ros-humble-tf2-ros, ros-humble-xacro
 Homepage: https://index.ros.org/p/swb_bldc_wheel/#humble
 Priority: optional
 Section: misc
-Filename: pool/main/r/ros-humble-swb-bldc-wheel/ros-humble-swb-bldc-wheel_1.0.1-0jammy+main15_arm64.deb
-Size: 436414
-SHA256: ef53720f1cb86ac17bb21e49e9252345964f9f5b7a09a6c6a79918c8216f9dd9
-SHA1: 0f17cd545240bd1b6d2b7b73dc51b82dcd92df79
-MD5sum: 7761d613d424a93cbc8a00145be6da81
+Filename: pool/main/r/ros-humble-swb-bldc-wheel/ros-humble-swb-bldc-wheel_1.0.1-0jammy+main16_arm64.deb
+Size: 440108
+SHA256: fe872fc3fc645d0b655a513cbb61366b5074af8237ba3d5260a4a0bd7562bb36
+SHA1: c368b2e242f51d03ca7743e8c2a0f2c0c61e7c1f
+MD5sum: 0749d01fd7ae5901b117f2699c422bbe
 Description: ROS 2 package for RS485 communication with the ZLAC8015D motor driver
 
 Package: ros-humble-swb-bn-sequence
