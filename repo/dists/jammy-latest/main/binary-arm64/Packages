@@ -15,21 +15,21 @@ MD5sum: 03cc6e7e7a0f220953388757a424ec99
 Description: The rplidar ros2 package, support rplidar A2/A1 and A3/S1
 
 Package: ros-humble-swb-battery
-Version: 1.0.1-0jammy+main14
+Version: 1.1.0-0jammy+main15
 Architecture: arm64
 Maintainer: "orangepi" <orangepi@todo.todo>
-Installed-Size: 690
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), liblgpio1 (>= 0.1.6.1), libpython3.10 (>= 3.10.0), libstdc++6 (>= 11), ros-humble-fastcdr, nlohmann-json3-dev, ros-humble-rclcpp, ros-humble-rosidl-default-runtime, ros-humble-std-msgs, ros-humble-swb-serial (>= 1.2.2)
+Installed-Size: 2950
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), liblgpio1 (>= 0.1.6.1), libpython3.10 (>= 3.10.0), libstdc++6 (>= 11), ros-humble-fastcdr, ros-humble-rclcpp, ros-humble-rosidl-default-runtime, ros-humble-std-msgs, ros-humble-swb-serial (>= 1.2.2)
 Homepage: https://index.ros.org/p/swb_battery/#humble
 Priority: optional
 Section: misc
-Filename: pool/main/r/ros-humble-swb-battery/ros-humble-swb-battery_1.0.1-0jammy+main14_arm64.deb
-Size: 121084
-SHA256: c8f6449a446aca660286160e6ff21353e65af9b934e8ff0ba843799c9dec65fe
-SHA1: 7aad96bdabf0876f3a355d74b1157b0a0585a7ef
-MD5sum: 6674c07b1de4e39b21a18b1337a7d785
-Description: A package for interfacing with JBD (Jiangsu BaoDun) battery management systems.
- This package provides a C++ library for communicating with JBD batteries over serial communication, allowing reading of battery parameters such as voltage, current, temperature, and cell voltages.
+Filename: pool/main/r/ros-humble-swb-battery/ros-humble-swb-battery_1.1.0-0jammy+main15_arm64.deb
+Size: 395682
+SHA256: cafb1fc92331c09ae67dd41371aa2a9ea6c0af221a9f1d038017634b226a5dae
+SHA1: a737d2563c18ebe5b204be6df30dd79f605c18ff
+MD5sum: 88ad528c4a366b352db7595e1ad1c3ba
+Description: Driver and ROS 2 node for JBD (Jiabaida) smart BMS boards over UART / RS485.
+ Publishes pack state (/battery/info), full status (/battery/status) and decoded BMS protections with cause and action plus communication health (/battery/error).
 
 Package: ros-humble-swb-bldc-wheel
 Version: 1.0.1-0jammy+main16
