@@ -1,16 +1,16 @@
 Package: ros-humble-swb-person-follower
-Version: 0.1.0-0jammy+main23cix
+Version: 0.1.0-0jammy+main24cix
 Architecture: amd64
 Maintainer: "Muhammad Alhaddad" <ubuntu.msa@gmail.com>
-Installed-Size: 34096
+Installed-Size: 34101
 Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.3.1), libpython3.10 (>= 3.10.0), libstdc++6 (>= 5.2), ros-humble-fastcdr, python3-matplotlib, python3-numpy, python3-opencv, python3-pip, python3-psutil, python3-yaml, ros-humble-action-msgs, ros-humble-ament-index-python, ros-humble-cv-bridge, ros-humble-geometry-msgs, ros-humble-launch-ros, ros-humble-lifecycle-msgs, ros-humble-nav2-lifecycle-manager, ros-humble-rcl-interfaces, ros-humble-rclpy, ros-humble-rosidl-default-runtime, ros-humble-sensor-msgs, ros-humble-std-msgs, ros-humble-std-srvs, ros-humble-tf2-geometry-msgs, ros-humble-tf2-ros, ros-humble-visualization-msgs
 Homepage: https://index.ros.org/p/swb_person_follower/#humble
 Priority: optional
 Section: misc
-Filename: pool/main/r/ros-humble-swb-person-follower/ros-humble-swb-person-follower_0.1.0-0jammy+main23cix_amd64.deb
-Size: 20738416
-SHA256: c4139ce89c45e44d2d1ce94f95195edd3882cb2cd1ba015c8afd6e4dca6e6072
-SHA1: 5efa5a1d41cba453838fe47995f5660f0fe84dbe
-MD5sum: 13234cf2f037901186401872b995e1e1
+Filename: pool/main/r/ros-humble-swb-person-follower/ros-humble-swb-person-follower_0.1.0-0jammy+main24cix_amd64.deb
+Size: 20736224
+SHA256: 3248865143cdc934949e2251a6b7736cd3d6c2df4092d0aab692588865a9544f
+SHA1: adfdc660301c00b5b0e2575328eabbec5aa125ae
+MD5sum: 029f46d2024075bc444943f3af0d0a33
 Description: TODO: Package description
 
