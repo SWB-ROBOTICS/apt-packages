@@ -15,19 +15,19 @@ MD5sum: 11fb33d00b497a25700e21217151b183
 Description: The rplidar ros2 package, support rplidar A2/A1 and A3/S1
 
 Package: ros-humble-swb-battery
-Version: 1.1.0-0jammy+main15
+Version: 1.1.0-0jammy+main16
 Architecture: amd64
 Maintainer: "orangepi" <orangepi@todo.todo>
-Installed-Size: 3078
+Installed-Size: 3098
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), liblgpio1 (>= 0.1.6.1), libpython3.10 (>= 3.10.0), libstdc++6 (>= 11), ros-humble-fastcdr, ros-humble-rclcpp, ros-humble-rosidl-default-runtime, ros-humble-std-msgs, ros-humble-swb-serial (>= 1.2.2)
 Homepage: https://index.ros.org/p/swb_battery/#humble
 Priority: optional
 Section: misc
-Filename: pool/main/r/ros-humble-swb-battery/ros-humble-swb-battery_1.1.0-0jammy+main15_amd64.deb
-Size: 412584
-SHA256: 4fe2d9f3b8eb1998c557c5cf4915735aa04e251f05b283bc8af820a9033d5907
-SHA1: d7cedb5ea3c15d3bafea466e940ed602bb06e9cc
-MD5sum: d525db2514ea702c1b919b574bd9f61d
+Filename: pool/main/r/ros-humble-swb-battery/ros-humble-swb-battery_1.1.0-0jammy+main16_amd64.deb
+Size: 420176
+SHA256: f8a8f1cd50f70f8af61d39ae52a207c50f157b9347f11448ddcfce4fb1a00579
+SHA1: f4d23fc46039b85375c882bca2b860eb0ac49459
+MD5sum: 93765fc0dcc42ea33a43b5b75602f4af
 Description: Driver and ROS 2 node for JBD (Jiabaida) smart BMS boards over UART / RS485.
  Publishes pack state (/battery/info), full status (/battery/status) and decoded BMS protections with cause and action plus communication health (/battery/error).
 
