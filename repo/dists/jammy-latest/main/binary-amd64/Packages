@@ -32,19 +32,19 @@ Description: Driver and ROS 2 node for JBD (Jiabaida) smart BMS boards over UART
  Publishes pack state (/battery/info), full status (/battery/status) and decoded BMS protections with cause and action plus communication health (/battery/error).
 
 Package: ros-humble-swb-bldc-wheel
-Version: 1.0.1-0jammy+main16
+Version: 1.0.1-0jammy+main17
 Architecture: amd64
 Maintainer: "Seung Seok Oh" <oxcarxierra@gmail.com>
-Installed-Size: 2839
+Installed-Size: 2822
 Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), liblgpio1 (>= 0.1.6.1), libpython3.10 (>= 3.10.0), libstdc++6 (>= 11), ros-humble-fastcdr, nlohmann-json3-dev, ros-humble-controller-manager, ros-humble-diff-drive-controller, ros-humble-geometry-msgs, ros-humble-hardware-interface, ros-humble-joint-state-broadcaster, ros-humble-nav-msgs, ros-humble-pluginlib, ros-humble-rclcpp, ros-humble-rclcpp-lifecycle, ros-humble-robot-state-publisher, ros-humble-rosidl-default-generators, ros-humble-rosidl-default-runtime, ros-humble-sensor-msgs, ros-humble-std-msgs, ros-humble-std-srvs, ros-humble-swb-serial (>= 1.2.2), ros-humble-tf2, ros-humble-tf2-geometry-msgs, ros-humble-tf2-ros, ros-humble-xacro
 Homepage: https://index.ros.org/p/swb_bldc_wheel/#humble
 Priority: optional
 Section: misc
-Filename: pool/main/r/ros-humble-swb-bldc-wheel/ros-humble-swb-bldc-wheel_1.0.1-0jammy+main16_amd64.deb
-Size: 468890
-SHA256: b79f2f42794b0ee424239670aeef4b070e87ff2a9bb457dad2880741d6d14df3
-SHA1: df2938bd7c5d4f1840f5d057324a7584331d476d
-MD5sum: a0969addddd1cae62d83a6d4c8014913
+Filename: pool/main/r/ros-humble-swb-bldc-wheel/ros-humble-swb-bldc-wheel_1.0.1-0jammy+main17_amd64.deb
+Size: 464196
+SHA256: 56ccd27b48d6031ab6aed504a6a96c3052f1acd4df198b9c81e5e71ce970fe8f
+SHA1: 3e6691e806e2ebc7694e56f0812f3b9aeb3845bc
+MD5sum: 62c0d923c1d579c9df0afb05308fc787
 Description: ROS 2 package for RS485 communication with the ZLAC8015D motor driver
 
 Package: ros-humble-swb-bn-sequence
