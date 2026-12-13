@@ -161,23 +161,23 @@ MD5sum: 5cc5c7d5dc7b8276f3a6d3370dc0aac8
 Description: ROS2 Behavior Tree with YONO and Navigation Wait
 
 Package: ros-humble-swb-power
-Version: 1.1.0-0jammy+main16
+Version: 1.1.0-0jammy+main17
 Architecture: amd64
 Maintainer: "Mohammed Almsitef" <almsitefmohammed@gmail.com>
-Installed-Size: 1155
+Installed-Size: 1168
 Depends: libc6 (>= 2.35), libgcc-s1 (>= 3.3.1), liblgpio1 (>= 0.1.6.1), libstdc++6 (>= 11), ros-humble-geometry-msgs, ros-humble-launch-ros, ros-humble-nav-msgs, ros-humble-rclcpp, ros-humble-rclcpp-action, ros-humble-rclcpp-lifecycle, ros-humble-std-srvs, ros-humble-swb-power-interfaces
 Homepage: https://index.ros.org/p/swb_power/#humble
 Priority: optional
 Section: misc
-Filename: pool/main/r/ros-humble-swb-power/ros-humble-swb-power_1.1.0-0jammy+main16_amd64.deb
-Size: 271982
-SHA256: fa496305a54f91411e1ecd4fa365ea73d8d02c6c2f1b9ca7f5fed175206a4d05
-SHA1: 8e70c04046270a0fb374f19905969158cc8b9fda
-MD5sum: 68913de45e37b60c359f81a465aef349
+Filename: pool/main/r/ros-humble-swb-power/ros-humble-swb-power_1.1.0-0jammy+main17_amd64.deb
+Size: 274462
+SHA256: 54c7492798a5c057a7a5ece62e4098f839162bb907d024b7ead09100dc3dc6d6
+SHA1: b798d085eb44e3cbaffb3f225bd55ca429b2a312
+MD5sum: b1623872aaacf355e86bc00d874cf053
 Description: Lifecycle ROS 2 node for SWB robots: IR-guided autonomous docking, timed undocking and charging relay control.
 
 Package: ros-humble-swb-power-interfaces
-Version: 1.1.0-0jammy+main16
+Version: 1.1.0-0jammy+main17
 Architecture: amd64
 Maintainer: "Mohammed Almsitef" <almsitefmohammed@gmail.com>
 Installed-Size: 2565
@@ -185,11 +185,11 @@ Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.3.1), libpython3.10 (>= 3.10.0), libstd
 Homepage: https://index.ros.org/p/swb_power_interfaces/#humble
 Priority: optional
 Section: misc
-Filename: pool/main/r/ros-humble-swb-power-interfaces/ros-humble-swb-power-interfaces_1.1.0-0jammy+main16_amd64.deb
-Size: 154936
-SHA256: e1efd7ff824e063e9424956290474f9a15b6a77c7539c7ae5ba6a9647caab10e
-SHA1: 99894d9613766e705878a94de895cbc6612329e5
-MD5sum: b7f40cebfb27ea984800181b526b8460
+Filename: pool/main/r/ros-humble-swb-power-interfaces/ros-humble-swb-power-interfaces_1.1.0-0jammy+main17_amd64.deb
+Size: 154920
+SHA256: ecd374207e6e2aa813fe4f5de8bfaa9ea9c9df445be4ca38f7aba636b444659e
+SHA1: 3bf1a44ac6018c29c1dddf818ce59b0136d5afc9
+MD5sum: 4ffed9160b69d5da848ff1daaa2e4da4
 Description: Messages and actions (Dock, Undock, docking/charging/IR status) for the SWB swb_power docking and charging node.
 
 Package: ros-humble-swb-robot
