@@ -241,19 +241,19 @@ MD5sum: 3b5a7c41f7730348f1cff8b14f5d98a4
 Description: Filters the robot's body out of point clouds.
 
 Package: ros-humble-swb-rplidar-filter
-Version: 0.1.0-0jammy+main7
+Version: 0.1.0-0jammy+main9
 Architecture: arm64
 Maintainer: "ros" <ros@todo.todo>
-Installed-Size: 40
+Installed-Size: 42
 Depends: ros-humble-rclpy, ros-humble-sensor-msgs
 Homepage: https://index.ros.org/p/swb_rplidar_filter/#humble
 Priority: optional
 Section: misc
-Filename: pool/main/r/ros-humble-swb-rplidar-filter/ros-humble-swb-rplidar-filter_0.1.0-0jammy+main7_arm64.deb
-Size: 5888
-SHA256: ec54f67ac4ca8650bd47634bba0a5b947c8e2543bedd8369c201e45fcc1cae4e
-SHA1: 4522aca149d6ea6ab3d14640df3896c3d398dc81
-MD5sum: a3f5c6b0f78d961d505af5acc0525a1d
+Filename: pool/main/r/ros-humble-swb-rplidar-filter/ros-humble-swb-rplidar-filter_0.1.0-0jammy+main9_arm64.deb
+Size: 6904
+SHA256: 01c087d8c9016471bea459839fbabdf01c310d72bbee0ccd9756ed4f239bce3f
+SHA1: a1bfa521bf5b2e4cb421a5cf78453a09ecc979eb
+MD5sum: f41165fa87ebdbac93cb7fb72a1331a2
 Description: TODO: Package description
 
 Package: ros-humble-swb-serial
