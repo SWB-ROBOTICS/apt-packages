@@ -1,16 +1,16 @@
 Origin: SWB Robotics
 Label: SWB Robotics Latest (main)
 Codename: jammy-latest
-Date: Sun, 13 Dec 2026 08:32:59 UTC
+Date: Sun, 13 Dec 2026 08:43:29 UTC
 Architectures: amd64 arm64 i386 armhf
 Components: main
 Description: Rolling builds of the latest main branch for SWB Robotics ROS2 Humble packages. NOT stable - for testing only.
 MD5Sum:
- bdd209266f79662596fc5be8ae5d90c7 22396 main/binary-amd64/Packages
- 3349c797fd326f62f70ffe7773d0fa2a 5955 main/binary-amd64/Packages.gz
+ aa44fbffc52fce1c45dd2e921f603b3d 22396 main/binary-amd64/Packages
+ 73f306301536c52db6eb82a3016013ca 5950 main/binary-amd64/Packages.gz
  f34750177fd51802631a9ffdab1da161 215 main/binary-amd64/Release
- 7617f71b38e4738a80865cf69674eaf6 22386 main/binary-arm64/Packages
- e5331d5e41f98bbcb09a0b583cf81d26 5954 main/binary-arm64/Packages.gz
+ 4c78ce8081015511f11aed714f6f288d 22386 main/binary-arm64/Packages
+ cf694418a328261b0abbff369aca7fab 5950 main/binary-arm64/Packages.gz
  20d0b68c4ec55bf7a33a613a1d51e397 215 main/binary-arm64/Release
  d41d8cd98f00b204e9800998ecf8427e 0 main/binary-i386/Packages
  7029066c27ac6f5ef18d660d5741979a 20 main/binary-i386/Packages.gz
@@ -19,11 +19,11 @@ MD5Sum:
  7029066c27ac6f5ef18d660d5741979a 20 main/binary-armhf/Packages.gz
  d15d78eb69e95d3254ceb576f6c79221 215 main/binary-armhf/Release
 SHA1:
- 85207083301e7f45a9c1f31806dca0215edfc72e 22396 main/binary-amd64/Packages
- 19b01bae62e4ffc1343ef569172ba905edabaaad 5955 main/binary-amd64/Packages.gz
+ c60ddd7905932bfb6b4fba745343bf0c6e1922ae 22396 main/binary-amd64/Packages
+ 77b9e3c17d033b907d9b6f8198da66d71d6d4a54 5950 main/binary-amd64/Packages.gz
  ec366fef5a7d6c4112cd04d3f78e5e6327ea6c3b 215 main/binary-amd64/Release
- b58740705f02c81e0cc5eae258e6bc383584559e 22386 main/binary-arm64/Packages
- 25a82832faf40884d508389b98d162a76a68750a 5954 main/binary-arm64/Packages.gz
+ 30b49a1acf58f7ed5c0733e9401d0ffe4fca2778 22386 main/binary-arm64/Packages
+ 0c0d00ef23f80aa2658d97c9120f47a4ad95b58a 5950 main/binary-arm64/Packages.gz
  9b700a38cdc63b67c1bdc8316402f027187e9607 215 main/binary-arm64/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-i386/Packages
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-i386/Packages.gz
@@ -32,11 +32,11 @@ SHA1:
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-armhf/Packages.gz
  ace2b0c1fcf05453f18eb8a5d19170e6ba4406ce 215 main/binary-armhf/Release
 SHA256:
- a221740893ec5b7df34f23ac80762bc75ad6c5f17917c47b866992ee405b1bcd 22396 main/binary-amd64/Packages
- 2282f7cd65c3e43f0f54d1baac6a9d183a0607c0f782f907fcf378f22270c467 5955 main/binary-amd64/Packages.gz
+ 7fc9c0f4e0c2768510b304c87868e5d8c08e5e1e48ac37b84c442c0a5f6136a4 22396 main/binary-amd64/Packages
+ b5d62df7d693f9b22ff762616a086f4f10b07d800ac7ae258670385872a245f0 5950 main/binary-amd64/Packages.gz
  5d0cda130fa922aaa1caebfe01d20abd2e027ec61a9efeeba7149c0a9e9e1455 215 main/binary-amd64/Release
- 5c7dcbc8db980065ec3026fb30012ac54ff088014f5da24e660752afeafa93f5 22386 main/binary-arm64/Packages
- e1f4f6aae968ec8a5b20669b3729d711333112ded06ab6b7350b7ee56aaa84f1 5954 main/binary-arm64/Packages.gz
+ 47d4411d45e34ab6c8c23816e67e7aa2298794eb33b68c731c96f69dad246dec 22386 main/binary-arm64/Packages
+ 2581e0f2bb76618fe8e270112bdf93bebe468f8d5273247b6e87a5efde6dca72 5950 main/binary-arm64/Packages.gz
  53ec42813607d73aabd6a900ceca687c2d3f6a6a418e5dd58b5b9b683d4dbf87 215 main/binary-arm64/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-i386/Packages
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-i386/Packages.gz
