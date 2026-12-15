@@ -193,19 +193,19 @@ MD5sum: 4ffed9160b69d5da848ff1daaa2e4da4
 Description: Messages and actions (Dock, Undock, docking/charging/IR status) for the SWB swb_power docking and charging node.
 
 Package: ros-humble-swb-robot
-Version: 2.2.0-0jammy+main100
+Version: 2.2.0-0jammy+main101
 Architecture: amd64
 Maintainer: "root" <root@todo.todo>
-Installed-Size: 17187
+Installed-Size: 17236
 Depends: libc6 (>= 2.35), libgcc-s1 (>= 3.3.1), libpython3.10 (>= 3.10.0), libsqlite3-0 (>= 3.6.5), libstdc++6 (>= 11), ros-humble-fastcdr, python3-yaml, ros-humble-ament-index-cpp, ros-humble-controller-manager, ros-humble-diagnostic-msgs, ros-humble-diff-drive-controller, ros-humble-foxglove-bridge, ros-humble-geometry-msgs, ros-humble-joint-state-broadcaster, ros-humble-joint-state-publisher, ros-humble-joint-state-publisher-gui, ros-humble-nav-msgs, ros-humble-nav2-bringup, ros-humble-nav2-lifecycle-manager, ros-humble-nav2-msgs, ros-humble-orbbec-camera, ros-humble-rclcpp, ros-humble-rclcpp-action, ros-humble-rclcpp-components, ros-humble-rcpputils, ros-humble-robot-localization, ros-humble-robot-state-publisher, ros-humble-ros2launch, ros-humble-ros2pkg, ros-humble-ros2run, ros-humble-ros2topic, ros-humble-rosidl-default-runtime, ros-humble-rosidl-typesupport-introspection-cpp, ros-humble-rviz2, ros-humble-sensor-msgs, ros-humble-sllidar-ros2, ros-humble-std-msgs, ros-humble-std-srvs, ros-humble-swb-battery, ros-humble-swb-bldc-wheel, ros-humble-swb-interactions, ros-humble-swb-laser-scan-merger, ros-humble-swb-mqtt-bridge, ros-humble-swb-pcl-processor, ros-humble-swb-power, ros-humble-swb-power-interfaces, ros-humble-swb-rplidar-filter, ros-humble-swb-slam-toolbox, ros-humble-swb-web-bridge, ros-humble-tf2, ros-humble-tf2-ros, ros-humble-topic-tools, ros-humble-topic-tools-interfaces, ros-humble-twist-mux, ros-humble-urdf, ros-humble-xacro
 Homepage: https://index.ros.org/p/swb_robot/#humble
 Priority: optional
 Section: misc
-Filename: pool/main/r/ros-humble-swb-robot/ros-humble-swb-robot_2.2.0-0jammy+main100_amd64.deb
-Size: 2202642
-SHA256: a5d55868d2a767e0395287922c37f4fb2da3f9d46199a96119cd1e750bbaf673
-SHA1: 95710de97406396593689a5e364048b3d7876c0a
-MD5sum: 31f3dee1b46f2b3f3f3abc5d42f18d30
+Filename: pool/main/r/ros-humble-swb-robot/ros-humble-swb-robot_2.2.0-0jammy+main101_amd64.deb
+Size: 2209702
+SHA256: 80b8434f47370934d4928960ddd33817eb13868b3e43da172c7cc6768ea84a3e
+SHA1: 1d499b4b2dcb2de743f7f1bd09e42de6d79c305f
+MD5sum: 6baf5cba89229e50fce5dc70baed5b74
 Description: TODO: Package description
 
 Package: ros-humble-swb-robot-description
