@@ -193,7 +193,7 @@ MD5sum: 9a6b951c50f05f9bb1bb3be8da7cfda6
 Description: Messages and actions (Dock, Undock, docking/charging/IR status) for the SWB swb_power docking and charging node.
 
 Package: ros-humble-swb-robot
-Version: 2.2.0-0jammy+main102
+Version: 2.2.0-0jammy+main103
 Architecture: arm64
 Maintainer: "root" <root@todo.todo>
 Installed-Size: 16820
@@ -201,11 +201,11 @@ Depends: libc6 (>= 2.35), libgcc-s1 (>= 3.3.1), libpython3.10 (>= 3.10.0), libsq
 Homepage: https://index.ros.org/p/swb_robot/#humble
 Priority: optional
 Section: misc
-Filename: pool/main/r/ros-humble-swb-robot/ros-humble-swb-robot_2.2.0-0jammy+main102_arm64.deb
-Size: 2139116
-SHA256: fb4838b40edcc84219145e47a9cfbdc411f538b92c856914b08632b1ca80aacb
-SHA1: a10ec6f2c6a21174aa8a62a20d8b52a4aa84d54e
-MD5sum: 6f8705f08302c676699b42aca62e713a
+Filename: pool/main/r/ros-humble-swb-robot/ros-humble-swb-robot_2.2.0-0jammy+main103_arm64.deb
+Size: 2139564
+SHA256: 40a5887ccda765d53a0277fe1cc9a2675c932c3e15a0716654002170f207ec2e
+SHA1: 748607ce75e36af463179c33fe02b91021967d3f
+MD5sum: 6044ee6c3666d59080af0918c4e36d11
 Description: TODO: Package description
 
 Package: ros-humble-swb-robot-description
