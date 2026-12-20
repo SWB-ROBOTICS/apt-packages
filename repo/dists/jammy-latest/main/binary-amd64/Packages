@@ -273,10 +273,10 @@ Description: Serial is a cross-platform, simple to use library for using serial 
  This library provides a C++, object oriented interface for interacting with RS-232 like devices on Linux and Windows.
 
 Package: ros-humble-swb-slam-toolbox
-Version: 2.6.11-0jammy+main4
+Version: 2.6.11-0jammy+main5
 Architecture: amd64
 Maintainer: "Steve Macenski" <stevenmacenski@gmail.com>
-Installed-Size: 12649
+Installed-Size: 12650
 Depends: libboost-serialization1.74.0 (>= 1.74.0), libboost-thread1.74.0 (>= 1.74.0), libc6 (>= 2.35), libceres2 (>= 2.0.0+dfsg1), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libgoogle-glog0v5 (>= 0.5.0+really0.4.0), liborocos-kdl1.5 (>= 1.5.1), libpython3.10 (>= 3.10.0), libqt5core5a (>= 5.15.1), libqt5widgets5 (>= 5.0.2), libstdc++6 (>= 11), libtbb12 (>= 2021.4.0), libtinyxml2-9 (>= 8.0.0), libunwind8, ros-humble-fastcdr, libboost-all-dev, libceres-dev, libeigen3-dev, liblapack-dev, libqt5gui5, libqt5opengl5, libsuitesparse-dev, libtbb-dev, ros-humble-bond, ros-humble-bondcpp, ros-humble-builtin-interfaces, ros-humble-interactive-markers, ros-humble-lifecycle-msgs, ros-humble-message-filters, ros-humble-nav-msgs, ros-humble-nav2-map-server, ros-humble-pluginlib, ros-humble-rclcpp, ros-humble-rclcpp-lifecycle, ros-humble-rosidl-default-generators, ros-humble-rviz-common, ros-humble-rviz-default-plugins, ros-humble-rviz-ogre-vendor, ros-humble-rviz-rendering, ros-humble-sensor-msgs, ros-humble-std-msgs, ros-humble-std-srvs, ros-humble-tf2, ros-humble-tf2-geometry-msgs, ros-humble-tf2-ros, ros-humble-tf2-sensor-msgs, ros-humble-visualization-msgs
 Conflicts: ros-humble-slam-toolbox
 Replaces: ros-humble-slam-toolbox
@@ -284,11 +284,11 @@ Provides: ros-humble-slam-toolbox
 Homepage: https://index.ros.org/p/swb_slam_toolbox/#humble
 Priority: optional
 Section: misc
-Filename: pool/main/r/ros-humble-swb-slam-toolbox/ros-humble-swb-slam-toolbox_2.6.11-0jammy+main4_amd64.deb
-Size: 1694780
-SHA256: 6be6cfef65c75fb4f906058e378126ba731524cdf74813b1a97720dcbc877695
-SHA1: 5e193792a328c18b0d9f2e40c1ad0d527b3e3bfd
-MD5sum: 474ca1c48ad3a697d913a547443df74f
+Filename: pool/main/r/ros-humble-swb-slam-toolbox/ros-humble-swb-slam-toolbox_2.6.11-0jammy+main5_amd64.deb
+Size: 1694990
+SHA256: 4ae958d9d23442b27354931fe7f8c9c58d4ace11162cf646d075099bdbeda158
+SHA1: 57b5f7e68a58887c22cf2207561a35f5a5f3f074
+MD5sum: 28726ef7180135792be13109d28ea1ad
 Description: This package provides a sped up improved slam karto with updated SDK and visualization and modification toolsets
 
 Package: ros-humble-swb-ultra-sonic
