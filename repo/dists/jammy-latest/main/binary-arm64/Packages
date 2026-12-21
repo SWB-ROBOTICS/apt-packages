@@ -308,19 +308,19 @@ MD5sum: 4807302754ed0e5c70eeb44c14dd1cb5
 Description: ROS 2 package for UART communication with ultrasonic sensor
 
 Package: ros-humble-swb-web-bridge
-Version: 0.1.0-0jammy+main54
+Version: 0.1.0-0jammy+main55
 Architecture: arm64
 Maintainer: "Manara Systems" <dev@manara.com>
-Installed-Size: 8106
+Installed-Size: 8107
 Depends: libc6 (>= 2.34), libcpp-httplib0 (>= 0.10.3+ds), libgcc-s1 (>= 3.3.1), liborocos-kdl1.5 (>= 1.5.1), libssl3 (>= 3.0.0~~alpha1), libstdc++6 (>= 12), libyaml-cpp0.7 (>= 0.7.0), zlib1g (>= 1:1.2.0), libboost-dev, libcpp-httplib-dev, libwebsocketpp-dev, ros-humble-ament-index-cpp, ros-humble-geometry-msgs, ros-humble-nav-msgs, ros-humble-rcl, ros-humble-rcl-interfaces, ros-humble-rclcpp, ros-humble-rcpputils, ros-humble-rmw, ros-humble-rosidl-typesupport-cpp, ros-humble-rosidl-typesupport-introspection-cpp, ros-humble-sensor-msgs, ros-humble-std-msgs, ros-humble-std-srvs, ros-humble-tf2-geometry-msgs, ros-humble-tf2-ros
 Homepage: https://index.ros.org/p/swb_web_bridge/#humble
 Priority: optional
 Section: misc
-Filename: pool/main/r/ros-humble-swb-web-bridge/ros-humble-swb-web-bridge_0.1.0-0jammy+main54_arm64.deb
-Size: 1941918
-SHA256: 4bf1abae4fc554526ded0981f2bc2f70ee26d1df866f8765fd2ff59b36b4acb4
-SHA1: c8a19a98ad09132bb741561895484f62d7d31b8f
-MD5sum: 4ff8ac1e466816a0942be680bf9f173d
+Filename: pool/main/r/ros-humble-swb-web-bridge/ros-humble-swb-web-bridge_0.1.0-0jammy+main55_arm64.deb
+Size: 1941800
+SHA256: 08ce2138b52c468586dcc29c64bf0ae7722e5539f11b8e821509828a9e6c26a0
+SHA1: a2baca86ead56a07e4336cb4ed0cdd601382db1a
+MD5sum: c6a02e08421b4c62537ece9114ea528f
 Description: Professional Web-to-ROS2 Bridge
 
 Package: ros-humble-tf2-ros
